@@ -1,5 +1,13 @@
 ## 結論としては、API利用は無償ではできない
 
+### コマンド例
+`curl -X POST https://api.openai.com/v1/chat/completions -H "Content-Type: application/json" -H "Authorization: Bea
+rer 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" -d '{"model":"gpt-3.5-turbo", "message":"Hello!"}'`
+
+無料でできるのはジョークをGETすることくらい。
+`curl https://api.chucknorris.io/jokes/random`
+
+
 ### 参考
 * https://platform.openai.com/docs/guides/images/introduction
 * https://platform.openai.com/examples
