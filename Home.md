@@ -5,3 +5,5 @@ Welcome to the tencho-knowledge wiki!
 [[やってみた系]]
 
 [[研究・検証・検討]]
+
+[[追随したいサイト]]
