@@ -8,3 +8,4 @@ Welcome to the tencho-knowledge wiki!
 
 [[追随したいサイト]]
 
+[[トピックやキーワードをちょっと考えてみるTodoとコラム]]
